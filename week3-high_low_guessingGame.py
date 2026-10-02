@@ -29,6 +29,7 @@ def play_round():
             return
 
     alert("You LOST :( Try again.")
+    streak = 0
 
 
 def main():

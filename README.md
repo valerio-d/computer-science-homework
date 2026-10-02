@@ -9,7 +9,7 @@ A simple Python flashcard app which allows users to create flashcards sets.
 Sets can then be reviewed or edited through the same interface.
 
 **showcase:**
-![reviewing a set](assets/todoList-1.png)
+![reviewing a set](assets/flashcards-1.png)
 
 
 ---
@@ -24,4 +24,31 @@ Tasks can be marked as complete directly from the interface.
 ![creating a to-do list](assets/todoListVideo.gif)
 
 
+---
+### 3. High-Low_GuessingGame.py
+A simple Python program that gives the player 5 lifes to correctly guess a randomly chosen number from 0 to 100. The game automatically hints the player to whether their guess was too high or too low. 
 
+A streak feature is implemented, keeping track of how many rounds in a row the player guessed the number correctly.
+
+
+---
+### 4. PasswordStrengthChecker.py
+A password strenght checker program that allows the user to input a password to evaluate its strenght. 
+
+The program automatically estimates how much time it would take to crack the inputted password using: 
+$$
+\textit{Number of combinations} = N^L
+$$
+
+$$
+\begin{aligned}
+N &: \text{number of possible characters} \\
+L &: \text{length of the password (number of characters)}
+\end{aligned}
+$$
+
+![weak password](assets/weakPassword.png)
+![mid password](assets/midPassword.png)
+![strong password](assets/goodPassword.png)
+
+The program also checks whether the password contains any common sequences or text like "123" or "admin", and colored text is used for an improved user experience.

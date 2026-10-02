@@ -1,5 +1,7 @@
-# Computer Science Homework Repository
-    ~ Valerio Dapit ![Python](https://readmebadge.vercel.app/badges/python.svg)
+# Computer Science Homework Repository 
+    ~ Valerio Dapit 
+    
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![Python](https://readmebadge.vercel.app/badges/python.svg)
 ---
 ### 1. Flashcards.py
 A simple Python flashcard app which allows users to create flashcards sets.

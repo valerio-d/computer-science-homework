@@ -21,7 +21,7 @@ Multiple to-do lists can be created and exported to CSV files for easy storage a
 Tasks can be marked as complete directly from the interface.
 
 **showcase**
-![creating a to-do list](assets/creating_a_todolist.mov)
+![creating a to-do list](assets/todoListVideo.gif)
 
 
 

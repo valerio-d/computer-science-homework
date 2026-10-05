@@ -26,16 +26,17 @@ Tasks can be marked as complete directly from the interface.
 
 ---
 ### 3. High-Low_GuessingGame.py
-A simple Python program that gives the player 5 lifes to correctly guess a randomly chosen number from 0 to 100. The game automatically hints the player to whether their guess was too high or too low. 
+A simple Python program that gives the player 5 lives to correctly guess a randomly chosen number from 0 to 100. The game automatically hints the player to whether their guess was too high or too low. 
 
 A streak feature is implemented, keeping track of how many rounds in a row the player guessed the number correctly.
 
 
 ---
 ### 4. PasswordStrengthChecker.py
-A password strenght checker program that allows the user to input a password to evaluate its strenght. 
+A password strength checker program that allows the user to input a password to evaluate its strength. 
 
-The program automatically estimates how much time it would take to crack the inputted password using: 
+The program automatically estimates how much time it would take to crack the input password using: 
+
 $$
 \textit{Number of combinations} = N^L
 $$

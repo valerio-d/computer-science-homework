@@ -53,3 +53,11 @@ $$
 ![strong password](assets/goodPassword.png)
 
 The program also checks whether the password contains any common sequences or text like "123" or "admin", and colored text is used for an improved user experience.
+
+
+---
+### 5. AI_high-low_GuessingGame_solver.py
+An automatic solver for the previously created High-Low Guessing Game (week 3), which uses **Binary Search** to effectively find the number each round.
+
+![AI Guessing Correctly](assets/aiGuessing.png)
+Success Rate out of 1000 rounds (5 lives per round): *<span style="color:green"><b>*100%*<b></span>*.

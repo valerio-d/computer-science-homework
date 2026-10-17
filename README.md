@@ -60,4 +60,13 @@ The program also checks whether the password contains any common sequences or te
 An automatic solver for the previously created High-Low Guessing Game (week 3), which uses **Binary Search** to effectively find the number each round.
 
 ![AI Guessing Correctly](assets/aiGuessing.png)
-Success Rate out of 1000 rounds (5 lives per round): *<span style="color:green"><b>*100%*<b></span>*.
+Success Rate out of 1000 rounds (5 lives per round): *<span style="color:green"><b>100%</b></span>*.
+
+
+---
+### 6. Automatic .txt File Search
+A very simple Python pipeline which uses linear search to find a specific target in a .txt file.
+e.g., looking for a specific word in a Dictionary txt file.
+![Successful Search](assets/successfulSearchTXT.png)
+
+![Invalid Search](assets/invalidSearchTXT.png)

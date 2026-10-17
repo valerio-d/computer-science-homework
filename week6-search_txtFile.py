@@ -25,4 +25,4 @@ def main(file):
     searchInFile(file, target)
 
 
-main("dictionary.txt")
+main("input_output_files/dictionary.txt")

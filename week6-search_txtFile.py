@@ -18,7 +18,7 @@ def searchInFile(file, target):
 
 
 def main(file):
-    target = input("Please input target: ")
+    target = input("Please input target: ").strip().lower()
 
     print(f"\n{'='*10} txt File Search Initiated {'='*10}")
 

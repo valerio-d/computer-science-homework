@@ -101,22 +101,27 @@ def accessStoredRecipes():
     recipeName = questionary.text("Which recipe would you like to access?").ask()
 
     if not recipeName:
-        main()
+        return main()
 
     ingredients, procedure = loadRecipe(recipeName)
-    checklist = ([f"[INGREDIENT] {item}" for item in ingredients]+[f"[STEP] {item}" for item in procedure])
+    checklist = ([f"[INGREDIENT] {item}" for item in ingredients] +[f"[STEP] {item}" for item in procedure])
     questionary.checkbox("Recipe checklist (SPACE to check, ENTER to confirm):",choices=checklist).ask()
+
+    main()
 
 
 def main():
     print("WELCOME TO THE PYTHON RECIPE BOOK")
 
-    action = questionary.select("What would you like to do first?", choices=("Create new Recipe", "Access Stored Recipes")).ask()
+    action = questionary.select("What would you like to do first?", choices=("Create new Recipe", "Access Stored Recipes", "Exit")).ask()
 
     if action == "Create new Recipe":
         createNewRecipe()
 
-    else:
+    elif action == "Access Stored Recipes":
         accessStoredRecipes()
+
+    else:
+        return
 
 main()

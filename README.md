@@ -70,3 +70,13 @@ e.g., looking for a specific word in a Dictionary txt file.
 ![Successful Search](assets/successfulSearchTXT.png)
 
 ![Invalid Search](assets/invalidSearchTXT.png)
+
+
+---
+### 7. Colorful Spiral with python Turtle and Recursion
+A simple color spiral generator which conisists of a recursive function calling itself until the base case is reached to finish the spiral.
+
+<p align="center">
+  <img src="assets/RecursiveSpiral%20Background%20Removed.png" width="200" alt="Recursive Spiral">
+  <img src="assets/recursiveSpiral.gif" width="200" alt="Recursive Spiral GIF">
+</p>

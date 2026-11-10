@@ -80,3 +80,10 @@ A simple color spiral generator which conisists of a recursive function calling 
   <img src="assets/RecursiveSpiral%20Background%20Removed.png" width="200" alt="Recursive Spiral">
   <img src="assets/recursiveSpiral.gif" width="200" alt="Recursive Spiral GIF">
 </p>
+
+
+---
+### 8. Python console Recipe Book
+An intuitive Recipe Book which allows to create, save, and access interactive recipes as .csv files from the terminal console. <br>It uses libraries like <span><u><a href="https://questionary.readthedocs.io/en/stable/index.html">questionary</a></u></span> for a more intuitive user experience and <span><u><a href="https://docs.python.org/3/library/csv.html">csv</a></u></span> to store past recipies and be able to access them even after closing the program.<br><br>
+**showcase:**
+![Recipe Book Showcase](assets/recipeBookShowcase.gif)

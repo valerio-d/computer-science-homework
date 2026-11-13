@@ -55,7 +55,12 @@ def getProcedure():
 
 
 def createNewRecipe():
-    recipeName = str(input("Please enter the name of the Recipe: "))
+    recipeName = input("Please enter the name of the Recipe: ").strip()
+
+    if not recipeName:
+        print("Recipe name cannot be empty!")
+        return main()
+    
     ingredients = getIngredients()
     procedure = getProcedure()
 
@@ -73,27 +78,35 @@ def loadRecipe(recipeName):
     procedure = []
     current_section = None
 
-    file_name = f"input_output_files/{recipeName}_recipe.csv"
-    with open(file_name, mode="r", newline="", encoding="utf-8") as file:
-        reader = csv.reader(file)
+    file_name = f"{__file__.rsplit('/', 1)[0]}/input_output_files/{recipeName}_recipe.csv"
+    try:
+        with open(file_name, mode="r", newline="", encoding="utf-8") as file:
+            reader = csv.reader(file)
 
-        for row in reader:
-            if not row:
-                continue
+            for row in reader:
+                if not row:
+                    continue
 
-            if row[0] == "INGREDIENTS":
-                current_section = "ingredients"
-                continue
-            elif row[0] == "PROCEDURE":
-                current_section = "procedure"
-                continue
+                if row[0] == "INGREDIENTS":
+                    current_section = "ingredients"
+                    continue
+                elif row[0] == "PROCEDURE":
+                    current_section = "procedure"
+                    continue
 
-            item = f"{row[0]} {row[1]}"
+                if len(row) < 2:
+                    continue
 
-            if current_section == "ingredients":
-                ingredients.append(item)
-            elif current_section == "procedure":
-                procedure.append(item)
+                item = f"{row[0]} {row[1]}"
+
+                if current_section == "ingredients":
+                    ingredients.append(item)
+                elif current_section == "procedure":
+                    procedure.append(item)
+
+    except FileNotFoundError:
+        print("Recipe not found!")
+        return None
 
     return ingredients, procedure
 
@@ -104,6 +117,10 @@ def accessStoredRecipes():
         return main()
 
     ingredients, procedure = loadRecipe(recipeName)
+    if ingredients == None or procedure == None:
+        print("Recipe Not found")
+        main()
+    
     checklist = ([f"[INGREDIENT] {item}" for item in ingredients] +[f"[STEP] {item}" for item in procedure])
     questionary.checkbox("Recipe checklist (SPACE to check, ENTER to confirm):",choices=checklist).ask()
 

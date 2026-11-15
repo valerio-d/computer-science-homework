@@ -87,3 +87,12 @@ A simple color spiral generator which conisists of a recursive function calling 
 An intuitive Recipe Book which allows to create, save, and access interactive recipes as .csv files from the terminal console. <br>It uses libraries like <span><u><a href="https://questionary.readthedocs.io/en/stable/index.html">questionary</a></u></span> for a more intuitive user experience and <span><u><a href="https://docs.python.org/3/library/csv.html">csv</a></u></span> to store past recipies and be able to access them even after closing the program.<br><br>
 **showcase:**
 ![Recipe Book Showcase](assets/recipeBookShowcase.gif)
+
+
+---
+### 9. MorseCode Translator
+A simple console morsecode translator with Python. It uses a dictionary of morsecode characters and matches them to letters in the alphabet, allowing both encoding and decoding of inputted messages. Spaces are used to separate charcters and Underscores to separate words.
+<div style="width: 250px; height: 70px; padding: 10px; border: 1px solid white; margin: 0 auto;">
+<p align="center">Hello World!</p>
+<p align="center">.... . .-.. .-.. --- _ .-- --- .-. .-.. -.. -.-.--</p>
+</div>

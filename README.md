@@ -96,3 +96,18 @@ A simple console morsecode translator with Python. It uses a dictionary of morse
 <p align="center">Hello World!</p>
 <p align="center">.... . .-.. .-.. --- _ .-- --- .-. .-.. -.. -.-.--</p>
 </div>
+
+
+---
+### 10. Day of the Week
+A Python pipeline which uses the <span><u><a href="https://docs.python.org/3.0/library/datetime.html">datetime library</a></u></span> to provide the user with the exact day of the week of any inputted dates, including past and future dates.
+
+```console
+$ python main.py
+
+Please enter the date in format (DD, MM, YY): 
+
+25, 06, 10
+
+The date: 25, 06, 2010 was a Friday.
+```

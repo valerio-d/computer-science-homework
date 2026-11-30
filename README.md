@@ -111,3 +111,12 @@ Please enter the date in format (DD, MM, YY):
 
 The date: 25, 06, 2010 was a Friday.
 ```
+
+
+---
+### 11. Krillion Clone
+A simple clone of <span><u><a href="https://krillion.io">Krillion</a></u></span>, a popular browser Trivia Game that prompts question and gives points based on how rare your answers are.
+
+Uses Object Oriented Programming (OOP) to store multiple questions and answers with their corresponding rarity.
+
+Uses `questionary.autocomplete` for an intuitive autocomplete feature when typing your answer.
